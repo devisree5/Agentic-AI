@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "code": "print('Hello'",
+    "error_type": "SyntaxError",
+    "expected_explanation_contains": ["parentheses", "bracket", "missing"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 2,
+    "code": "x = 10\nprint(y)",
+    "error_type": "NameError",
+    "expected_explanation_contains": ["undefined", "variable", "assign"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 3,
+    "code": "def hello():\nprint('World')",
+    "error_type": "IndentationError",
+    "expected_explanation_contains": ["indentation", "whitespace", "tab"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 4,
+    "code": "x = [1, 2, 3]\nprint(x[5])",
+    "error_type": "IndexError",
+    "expected_explanation_contains": ["index", "range", "list"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 5,
+    "code": "x = int('hello')",
+    "error_type": "ValueError",
+    "expected_explanation_contains": ["convert", "integer", "string"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 6,
+    "code": "import nonExistentModule",
+    "error_type": "ModuleNotFoundError",
+    "expected_explanation_contains": ["module", "install", "import"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 7,
+    "code": "for i in range(10)\n    print(i)",
+    "error_type": "SyntaxError",
+    "expected_explanation_contains": ["colon", "syntax"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 8,
+    "code": "x = {'a': 1, 'b': 2}\nprint(x['c'])",
+    "error_type": "KeyError",
+    "expected_explanation_contains": ["key", "dictionary", "exist"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": 9,
+    "code": "x = 10\ny = 0\nresult = x / y",
+    "error_type": "ZeroDivisionError",
+    "expected_explanation_contains": ["zero", "division", "infinite"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": 10,
+    "code": "class MyClass:\n    def __init__(self):\n        self.x = 10\n\nobj = MyClass()\nprint(obj.y)",
+    "error_type": "AttributeError",
+    "expected_explanation_contains": ["attribute", "class", "exist"],
+    "difficulty": "intermediate"
+  }
+]

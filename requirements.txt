@@ -1,0 +1,18 @@
+# FastAPI and Server
+fastapi
+uvicorn
+
+# Code Analysis
+pylint
+
+# Environment and Configuration
+python-dotenv
+
+# Bytez SDK for LLM (supports OpenAI GPT models)
+bytez
+
+# HTTP Client (for potential future use)
+httpx
+
+# Pydantic (included with FastAPI but listed for clarity)
+pydantic
